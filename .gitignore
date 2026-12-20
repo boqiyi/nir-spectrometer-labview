@@ -1,0 +1,10 @@
+*.aliases
+*.lvlps
+*.docx
+*备份*.vi
+*.lvbitx
+/builds/
+*.csv
+*.log
+.DS_Store
+Thumbs.db
